@@ -1,98 +1,98 @@
 {
-  "last_updated": "2026-12-01T22:24:42.741333+00:00",
+  "last_updated": "2026-12-03T03:35:28.241405+00:00",
   "top_weapons": [
     {
-      "name": "Cronen Osprey",
+      "name": "Axion",
       "game": "mw4",
       "rank": 1
     },
     {
-      "name": "WZ.55 Striga",
+      "name": "VEL 46",
       "game": "mw4",
       "rank": 2
     },
     {
-      "name": "KG-7 Vulcan",
+      "name": "WZ.55 Striga",
       "game": "mw4",
       "rank": 3
     },
     {
-      "name": "M4",
+      "name": "KG-7 Vulcan",
       "game": "mw4",
       "rank": 4
     },
     {
-      "name": "VEL 46",
+      "name": "M4",
       "game": "mw4",
       "rank": 5
     },
     {
-      "name": "Mosin-Nagant",
+      "name": "PPSh-41",
       "game": "mw4",
       "rank": 6
     },
     {
-      "name": "ISO Nightshade",
+      "name": "Mosin-Nagant",
       "game": "mw4",
       "rank": 7
     },
     {
-      "name": "Han 86",
+      "name": "Cronen Osprey",
       "game": "mw4",
       "rank": 8
     },
     {
-      "name": "Kastov 762",
+      "name": "CSG-35",
       "game": "mw4",
       "rank": 9
     },
     {
-      "name": "Hyeon Burst",
+      "name": "Han 86",
       "game": "mw4",
       "rank": 10
     },
     {
-      "name": "Axion",
+      "name": "Patriot XMR",
       "game": "mw4",
       "rank": 11
     },
     {
-      "name": "Cronen Squall",
+      "name": "Kastov 762",
       "game": "mw4",
       "rank": 12
     },
     {
-      "name": "X-58 Nyx",
+      "name": "ISO Nightshade",
       "game": "mw4",
       "rank": 13
     },
     {
-      "name": "PPSh-41",
+      "name": "X-58 Nyx",
       "game": "mw4",
       "rank": 14
     },
     {
-      "name": "CSG-35",
+      "name": ".50 GS",
       "game": "mw4",
       "rank": 15
     },
     {
-      "name": ".50 GS",
+      "name": "Rezi 12",
       "game": "mw4",
       "rank": 16
     },
     {
-      "name": "Patriot XMR",
+      "name": "Hyeon Burst",
       "game": "mw4",
       "rank": 17
     },
     {
-      "name": "FiNN LMG",
+      "name": "Cronen Squall",
       "game": "mw4",
       "rank": 18
     },
     {
-      "name": "Rezi 12",
+      "name": "FiNN LMG",
       "game": "mw4",
       "rank": 19
     },
@@ -104,12 +104,12 @@
   ],
   "top_meta_scores": [
     {
-      "name": "Cronen Squall",
-      "score": 4.44
+      "name": ".50 GS",
+      "score": 4.25
     },
     {
-      "name": "PPSh-41",
-      "score": 4.35
+      "name": "Cronen Squall",
+      "score": 3.85
     }
   ],
   "top_attachments": [
@@ -118,7 +118,7 @@
       "count": 1
     },
     {
-      "name": "FJX Sypher 27",
+      "name": "FJX Sypher 27\"",
       "count": 1
     },
     {
@@ -134,23 +134,23 @@
       "count": 1
     },
     {
-      "name": "Full Port Comp",
+      "name": "Bruen Retort .50",
       "count": 1
     },
     {
-      "name": "TT Banseok-24N",
+      "name": "KV Corsac Holo",
       "count": 1
     },
     {
-      "name": "ZLR Type C",
+      "name": "25 Round Drum Mag",
       "count": 1
     },
     {
-      "name": "Mire-50 Tac Grip",
+      "name": "TT Iron Guard Kit",
       "count": 1
     },
     {
-      "name": "MT-L5 Jinhwa",
+      "name": "Corvus Aves-3",
       "count": 1
     }
   ],
@@ -160,15 +160,15 @@
       "count": 2
     },
     {
-      "slot": "Barrel",
-      "count": 2
-    },
-    {
       "slot": "Optic",
       "count": 2
     },
     {
       "slot": "Magazine",
+      "count": 2
+    },
+    {
+      "slot": "Barrel",
       "count": 1
     },
     {
@@ -176,11 +176,11 @@
       "count": 1
     },
     {
-      "slot": "Underbarrel",
+      "slot": "Rear Grip",
       "count": 1
     },
     {
-      "slot": "Stock",
+      "slot": "Laser",
       "count": 1
     }
   ],
