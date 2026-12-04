@@ -1,8 +1,165 @@
 {
-  "last_updated": "2026-12-03T03:35:28.241956+00:00",
+  "last_updated": "2026-12-04T05:03:26.365211+00:00",
   "season": "S2R",
-  "weapon_count": 2,
+  "weapon_count": 3,
   "weapons": [
+    {
+      "id": "m4",
+      "name": "M4",
+      "type": "Assault Rifle",
+      "game": "mw2",
+      "icon": "",
+      "description": "",
+      "stats": {
+        "rpm": 811,
+        "ads": 235,
+        "bv": 900,
+        "damage": [
+          {
+            "base_rpm": 811,
+            "chest": 34,
+            "dropoff": 0,
+            "enemies_per_magazine": 3,
+            "final_rpm": 811,
+            "head": 41,
+            "lowerarm": 34,
+            "lowerleg": 30,
+            "multipliers": {
+              "chest": 1.1333,
+              "head": 1.3667,
+              "lowerarm": 1.1333,
+              "lowerleg": 1,
+              "neck": 1.1333,
+              "stomach": 1,
+              "upperarm": 1.1333,
+              "upperleg": 1
+            },
+            "neck": 34,
+            "shots_to_kill": 9,
+            "stomach": 30,
+            "time_between_shots": 73.98273736128236,
+            "ttk": 591.8618988902589,
+            "upperarm": 34,
+            "upperleg": 30
+          },
+          {
+            "base_rpm": 811,
+            "chest": 31,
+            "dropoff": 40,
+            "enemies_per_magazine": 3,
+            "final_rpm": 811,
+            "head": 37,
+            "lowerarm": 31,
+            "lowerleg": 27,
+            "multipliers": {
+              "chest": 1.1481,
+              "head": 1.3704,
+              "lowerarm": 1.1481,
+              "lowerleg": 1,
+              "neck": 1.1481,
+              "stomach": 1,
+              "upperarm": 1.1481,
+              "upperleg": 1
+            },
+            "neck": 31,
+            "shots_to_kill": 10,
+            "stomach": 27,
+            "time_between_shots": 73.98273736128236,
+            "ttk": 665.8446362515413,
+            "upperarm": 31,
+            "upperleg": 27
+          },
+          {
+            "base_rpm": 811,
+            "chest": 26,
+            "dropoff": 58,
+            "enemies_per_magazine": 2,
+            "final_rpm": 811,
+            "head": 31,
+            "lowerarm": 26,
+            "lowerleg": 23,
+            "multipliers": {
+              "chest": 1.1304,
+              "head": 1.3478,
+              "lowerarm": 1.1304,
+              "lowerleg": 1,
+              "neck": 1.1304,
+              "stomach": 1,
+              "upperarm": 1.1304,
+              "upperleg": 1
+            },
+            "neck": 26,
+            "shots_to_kill": 12,
+            "stomach": 23,
+            "time_between_shots": 73.98273736128236,
+            "ttk": 828.2545554185505,
+            "upperarm": 26,
+            "upperleg": 23
+          }
+        ],
+        "mag": 30
+      },
+      "loadouts": {
+        "aggressive": null,
+        "long_range": {
+          "attachments": [
+            {
+              "slot": "Muzzle",
+              "name": "FSS IS300"
+            },
+            {
+              "slot": "Barrel",
+              "name": "16 Highmark Barrel"
+            },
+            {
+              "slot": "Optic",
+              "name": "Cronen R808"
+            },
+            {
+              "slot": "Magazine",
+              "name": "45 Round Mag"
+            },
+            {
+              "slot": "Ammunition",
+              "name": "5.56 NATO High Velocity"
+            }
+          ],
+          "rating": 4.49,
+          "description": "Long Range meta build",
+          "loadout_code": "A05-3KB4J-BPH2Q-EW11",
+          "image": null
+        },
+        "balanced": null,
+        "sniper_support": {
+          "attachments": [
+            {
+              "slot": "Muzzle",
+              "name": "XRK Mil-Tac Suppressor"
+            },
+            {
+              "slot": "Optic",
+              "name": "ZLR Type C"
+            },
+            {
+              "slot": "Underbarrel",
+              "name": "Hurricane Grip"
+            },
+            {
+              "slot": "Stock",
+              "name": "Hurricane Stock"
+            },
+            {
+              "slot": "Laser",
+              "name": "SA Laz-500"
+            }
+          ],
+          "rating": 4.88,
+          "description": "Sniper Support meta build",
+          "loadout_code": "A05-B1GMX-4IEU1-1",
+          "image": null
+        }
+      }
+    },
     {
       "id": "cronen-squall",
       "name": "Cronen Squall",

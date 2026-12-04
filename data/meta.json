@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T03:35:28.241405+00:00",
+  "last_updated": "2026-12-04T05:03:26.364600+00:00",
   "top_weapons": [
     {
       "name": "Axion",
@@ -7,17 +7,17 @@
       "rank": 1
     },
     {
-      "name": "VEL 46",
+      "name": "PPSh-41",
       "game": "mw4",
       "rank": 2
     },
     {
-      "name": "WZ.55 Striga",
+      "name": "KG-7 Vulcan",
       "game": "mw4",
       "rank": 3
     },
     {
-      "name": "KG-7 Vulcan",
+      "name": "WZ.55 Striga",
       "game": "mw4",
       "rank": 4
     },
@@ -27,7 +27,7 @@
       "rank": 5
     },
     {
-      "name": "PPSh-41",
+      "name": "VEL 46",
       "game": "mw4",
       "rank": 6
     },
@@ -42,12 +42,12 @@
       "rank": 8
     },
     {
-      "name": "CSG-35",
+      "name": "Han 86",
       "game": "mw4",
       "rank": 9
     },
     {
-      "name": "Han 86",
+      "name": "CSG-35",
       "game": "mw4",
       "rank": 10
     },
@@ -104,6 +104,10 @@
   ],
   "top_meta_scores": [
     {
+      "name": "M4",
+      "score": 4.88
+    },
+    {
       "name": ".50 GS",
       "score": 4.25
     },
@@ -114,15 +118,51 @@
   ],
   "top_attachments": [
     {
+      "name": "Cronen R808",
+      "count": 2
+    },
+    {
+      "name": "FSS IS300",
+      "count": 1
+    },
+    {
+      "name": "16 Highmark Barrel",
+      "count": 1
+    },
+    {
+      "name": "45 Round Mag",
+      "count": 1
+    },
+    {
+      "name": "5.56 NATO High Velocity",
+      "count": 1
+    },
+    {
+      "name": "XRK Mil-Tac Suppressor",
+      "count": 1
+    },
+    {
+      "name": "ZLR Type C",
+      "count": 1
+    },
+    {
+      "name": "Hurricane Grip",
+      "count": 1
+    },
+    {
+      "name": "Hurricane Stock",
+      "count": 1
+    },
+    {
+      "name": "SA Laz-500",
+      "count": 1
+    },
+    {
       "name": "EXP Undertow Gen. 2",
       "count": 1
     },
     {
       "name": "FJX Sypher 27\"",
-      "count": 1
-    },
-    {
-      "name": "Cronen R808",
       "count": 1
     },
     {
@@ -157,39 +197,47 @@
   "top_slots": [
     {
       "slot": "Muzzle",
-      "count": 2
+      "count": 4
     },
     {
       "slot": "Optic",
-      "count": 2
+      "count": 4
     },
     {
       "slot": "Magazine",
-      "count": 2
+      "count": 3
     },
     {
       "slot": "Barrel",
-      "count": 1
+      "count": 2
     },
     {
       "slot": "Ammunition",
+      "count": 2
+    },
+    {
+      "slot": "Laser",
+      "count": 2
+    },
+    {
+      "slot": "Underbarrel",
+      "count": 1
+    },
+    {
+      "slot": "Stock",
       "count": 1
     },
     {
       "slot": "Rear Grip",
       "count": 1
-    },
-    {
-      "slot": "Laser",
-      "count": 1
     }
   ],
   "playstyle_coverage": {
     "aggressive": 1,
-    "long_range": 1,
+    "long_range": 2,
     "balanced": 0,
-    "sniper_support": 0
+    "sniper_support": 1
   },
   "popularity": [],
-  "total_weapons": 2
+  "total_weapons": 3
 }
