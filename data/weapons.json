@@ -1,165 +1,8 @@
 {
-  "last_updated": "2026-12-05T13:08:40.240186+00:00",
+  "last_updated": "2026-12-06T13:07:09.096926+00:00",
   "season": "S2R",
-  "weapon_count": 3,
+  "weapon_count": 2,
   "weapons": [
-    {
-      "id": "kastov-762",
-      "name": "Kastov 762",
-      "type": "Assault Rifle",
-      "game": "mw2",
-      "icon": "",
-      "description": "",
-      "stats": {
-        "rpm": 600,
-        "ads": 245,
-        "bv": 920,
-        "damage": [
-          {
-            "base_rpm": 600,
-            "chest": 44,
-            "dropoff": 0,
-            "enemies_per_magazine": 4,
-            "final_rpm": 600,
-            "head": 56,
-            "lowerarm": 44,
-            "lowerleg": 42,
-            "multipliers": {
-              "chest": 1.0476,
-              "head": 1.3333,
-              "lowerarm": 1.0476,
-              "lowerleg": 1,
-              "neck": 1.0476,
-              "stomach": 1,
-              "upperarm": 1.0476,
-              "upperleg": 1
-            },
-            "neck": 44,
-            "shots_to_kill": 7,
-            "stomach": 42,
-            "time_between_shots": 100,
-            "ttk": 600,
-            "upperarm": 44,
-            "upperleg": 42
-          },
-          {
-            "base_rpm": 600,
-            "chest": 38,
-            "dropoff": 44,
-            "enemies_per_magazine": 3,
-            "final_rpm": 600,
-            "head": 49,
-            "lowerarm": 38,
-            "lowerleg": 37,
-            "multipliers": {
-              "chest": 1.027,
-              "head": 1.3243,
-              "lowerarm": 1.027,
-              "lowerleg": 1,
-              "neck": 1.027,
-              "stomach": 1,
-              "upperarm": 1.027,
-              "upperleg": 1
-            },
-            "neck": 38,
-            "shots_to_kill": 8,
-            "stomach": 37,
-            "time_between_shots": 100,
-            "ttk": 700,
-            "upperarm": 38,
-            "upperleg": 37
-          },
-          {
-            "base_rpm": 600,
-            "chest": 35,
-            "dropoff": 64,
-            "enemies_per_magazine": 3,
-            "final_rpm": 600,
-            "head": 45,
-            "lowerarm": 35,
-            "lowerleg": 34,
-            "multipliers": {
-              "chest": 1.0294,
-              "head": 1.3235,
-              "lowerarm": 1.0294,
-              "lowerleg": 1,
-              "neck": 1.0294,
-              "stomach": 1,
-              "upperarm": 1.0294,
-              "upperleg": 1
-            },
-            "neck": 35,
-            "shots_to_kill": 9,
-            "stomach": 34,
-            "time_between_shots": 100,
-            "ttk": 819.5652173913044,
-            "upperarm": 35,
-            "upperleg": 34
-          }
-        ],
-        "mag": 30
-      },
-      "loadouts": {
-        "aggressive": null,
-        "long_range": {
-          "attachments": [
-            {
-              "slot": "Muzzle",
-              "name": "Gauge-12 Mono"
-            },
-            {
-              "slot": "Barrel",
-              "name": "BCS-K 589mm Barrel"
-            },
-            {
-              "slot": "Optic",
-              "name": "Cronen R808"
-            },
-            {
-              "slot": "Magazine",
-              "name": "45 Round Mag 7.62"
-            },
-            {
-              "slot": "Stock",
-              "name": "Hanbit Blitz v.9"
-            }
-          ],
-          "rating": 4.57,
-          "description": "Long Range meta build",
-          "loadout_code": "A01-23Y1W-CE5UH-11",
-          "image": null
-        },
-        "balanced": null,
-        "sniper_support": {
-          "attachments": [
-            {
-              "slot": "Barrel",
-              "name": "FJX Ghostfire 16.3\""
-            },
-            {
-              "slot": "Optic",
-              "name": "SZ Helios Holo"
-            },
-            {
-              "slot": "Magazine",
-              "name": "45 Round Mag"
-            },
-            {
-              "slot": "Rear Grip",
-              "name": "FJX Kastov Grip"
-            },
-            {
-              "slot": "Stock",
-              "name": "Kastov Dogfighter 27"
-            }
-          ],
-          "rating": 3.05,
-          "description": "Sniper Support meta build",
-          "loadout_code": "A01-T4472-C9931-1",
-          "image": null
-        }
-      }
-    },
     {
       "id": "cronen-squall",
       "name": "Cronen Squall",
@@ -173,85 +16,85 @@
         "bv": 910,
         "damage": [
           {
-            "base_rpm": 674,
-            "chest": 41,
             "dropoff": 0,
-            "enemies_per_magazine": 2,
+            "base_rpm": 674,
             "final_rpm": 674,
             "head": 50,
-            "lowerarm": 41,
-            "lowerleg": 36,
-            "multipliers": {
-              "chest": 1.1389,
-              "head": 1.3889,
-              "lowerarm": 1.1389,
-              "lowerleg": 1,
-              "neck": 1.1389,
-              "stomach": 1,
-              "upperarm": 1.1389,
-              "upperleg": 1
-            },
             "neck": 41,
-            "shots_to_kill": 8,
+            "chest": 41,
             "stomach": 36,
-            "time_between_shots": 89.02077151335311,
-            "ttk": 623.1454005934718,
+            "upperleg": 36,
+            "lowerleg": 36,
             "upperarm": 41,
-            "upperleg": 36
+            "lowerarm": 41,
+            "time_between_shots": 89.02077151335311,
+            "shots_to_kill": 8,
+            "ttk": 623.1454005934718,
+            "enemies_per_magazine": 2,
+            "multipliers": {
+              "head": 1.3889,
+              "neck": 1.1389,
+              "chest": 1.1389,
+              "upperarm": 1.1389,
+              "stomach": 1,
+              "lowerarm": 1.1389,
+              "upperleg": 1,
+              "lowerleg": 1
+            }
           },
           {
-            "base_rpm": 674,
-            "chest": 34,
             "dropoff": 38,
-            "enemies_per_magazine": 2,
+            "base_rpm": 674,
             "final_rpm": 674,
             "head": 42,
-            "lowerarm": 34,
-            "lowerleg": 30,
-            "multipliers": {
-              "chest": 1.1333,
-              "head": 1.4,
-              "lowerarm": 1.1333,
-              "lowerleg": 1,
-              "neck": 1.1333,
-              "stomach": 1,
-              "upperarm": 1.1333,
-              "upperleg": 1
-            },
             "neck": 34,
-            "shots_to_kill": 9,
+            "chest": 34,
             "stomach": 30,
-            "time_between_shots": 89.02077151335311,
-            "ttk": 712.1661721068249,
+            "upperleg": 30,
+            "lowerleg": 30,
             "upperarm": 34,
-            "upperleg": 30
+            "lowerarm": 34,
+            "time_between_shots": 89.02077151335311,
+            "shots_to_kill": 9,
+            "ttk": 712.1661721068249,
+            "enemies_per_magazine": 2,
+            "multipliers": {
+              "head": 1.4,
+              "neck": 1.1333,
+              "chest": 1.1333,
+              "upperarm": 1.1333,
+              "stomach": 1,
+              "lowerarm": 1.1333,
+              "upperleg": 1,
+              "lowerleg": 1
+            }
           },
           {
-            "base_rpm": 674,
-            "chest": 29,
             "dropoff": 62,
-            "enemies_per_magazine": 1,
+            "base_rpm": 674,
             "final_rpm": 674,
             "head": 36,
-            "lowerarm": 29,
-            "lowerleg": 26,
-            "multipliers": {
-              "chest": 1.1154,
-              "head": 1.3846,
-              "lowerarm": 1.1154,
-              "lowerleg": 1,
-              "neck": 1.1154,
-              "stomach": 1,
-              "upperarm": 1.1154,
-              "upperleg": 1
-            },
             "neck": 29,
-            "shots_to_kill": 11,
+            "chest": 29,
             "stomach": 26,
-            "time_between_shots": 89.02077151335311,
-            "ttk": 908.3395832653993,
+            "upperleg": 26,
+            "lowerleg": 26,
             "upperarm": 29,
-            "upperleg": 26
+            "lowerarm": 29,
+            "time_between_shots": 89.02077151335311,
+            "shots_to_kill": 11,
+            "ttk": 908.3395832653993,
+            "enemies_per_magazine": 1,
+            "multipliers": {
+              "head": 1.3846,
+              "neck": 1.1154,
+              "chest": 1.1154,
+              "upperarm": 1.1154,
+              "stomach": 1,
+              "lowerarm": 1.1154,
+              "upperleg": 1,
+              "lowerleg": 1
+            }
           }
         ],
         "mag": 20
@@ -291,133 +134,160 @@
       }
     },
     {
-      "id": "50-gs",
-      "name": ".50 GS",
-      "type": "Pistol",
+      "id": "vel-46",
+      "name": "VEL 46",
+      "type": "SMG",
       "game": "mw2",
       "icon": "",
       "description": "",
       "stats": {
-        "rpm": 167,
-        "ads": 180,
-        "bv": 460,
+        "rpm": 952,
+        "ads": 185,
+        "bv": 565,
         "damage": [
           {
-            "base_rpm": 167,
-            "chest": 75,
             "dropoff": 0,
-            "enemies_per_magazine": 1,
-            "final_rpm": 167,
-            "head": 100,
-            "lowerarm": 75,
-            "lowerleg": 75,
+            "base_rpm": 952,
+            "final_rpm": 952,
+            "head": 38,
+            "neck": 30,
+            "chest": 30,
+            "stomach": 25,
+            "upperleg": 25,
+            "lowerleg": 25,
+            "upperarm": 27,
+            "lowerarm": 27,
+            "time_between_shots": 63.02521008403362,
+            "shots_to_kill": 10,
+            "ttk": 567.2268907563025,
+            "enemies_per_magazine": 4,
             "multipliers": {
-              "chest": 1,
-              "head": 1.3333,
-              "lowerarm": 1,
-              "lowerleg": 1,
-              "neck": 1,
+              "head": 1.52,
+              "neck": 1.2,
+              "chest": 1.2,
+              "upperarm": 1.08,
               "stomach": 1,
-              "upperarm": 1,
-              "upperleg": 1
-            },
-            "neck": 75,
-            "shots_to_kill": 4,
-            "stomach": 75,
-            "time_between_shots": 359.2814371257485,
-            "ttk": 1077.8443113772455,
-            "upperarm": 75,
-            "upperleg": 75
+              "lowerarm": 1.08,
+              "upperleg": 1,
+              "lowerleg": 1
+            }
           },
           {
-            "base_rpm": 167,
-            "chest": 67,
-            "dropoff": 11,
-            "enemies_per_magazine": 1,
-            "final_rpm": 167,
-            "head": 90,
-            "lowerarm": 67,
-            "lowerleg": 67,
+            "dropoff": 12,
+            "base_rpm": 952,
+            "final_rpm": 952,
+            "head": 33,
+            "neck": 26,
+            "chest": 26,
+            "stomach": 22,
+            "upperleg": 22,
+            "lowerleg": 22,
+            "upperarm": 23,
+            "lowerarm": 23,
+            "time_between_shots": 63.02521008403362,
+            "shots_to_kill": 12,
+            "ttk": 693.2773109243698,
+            "enemies_per_magazine": 3,
             "multipliers": {
-              "chest": 1,
-              "head": 1.3433,
-              "lowerarm": 1,
-              "lowerleg": 1,
-              "neck": 1,
+              "head": 1.5,
+              "neck": 1.1818,
+              "chest": 1.1818,
+              "upperarm": 1.0455,
               "stomach": 1,
-              "upperarm": 1,
-              "upperleg": 1
-            },
-            "neck": 67,
-            "shots_to_kill": 5,
-            "stomach": 67,
-            "time_between_shots": 359.2814371257485,
-            "ttk": 1437.125748502994,
-            "upperarm": 67,
-            "upperleg": 67
+              "lowerarm": 1.0455,
+              "upperleg": 1,
+              "lowerleg": 1
+            }
           },
           {
-            "base_rpm": 167,
-            "chest": 52,
-            "dropoff": 20,
-            "enemies_per_magazine": 1,
-            "final_rpm": 167,
-            "head": 70,
-            "lowerarm": 52,
-            "lowerleg": 52,
+            "dropoff": 21,
+            "base_rpm": 952,
+            "final_rpm": 952,
+            "head": 27,
+            "neck": 21,
+            "chest": 21,
+            "stomach": 18,
+            "upperleg": 18,
+            "lowerleg": 18,
+            "upperarm": 19,
+            "lowerarm": 19,
+            "time_between_shots": 63.02521008403362,
+            "shots_to_kill": 15,
+            "ttk": 882.3529411764706,
+            "enemies_per_magazine": 2,
             "multipliers": {
-              "chest": 1,
-              "head": 1.3462,
-              "lowerarm": 1,
-              "lowerleg": 1,
-              "neck": 1,
+              "head": 1.5,
+              "neck": 1.1667,
+              "chest": 1.1667,
+              "upperarm": 1.0556,
               "stomach": 1,
-              "upperarm": 1,
-              "upperleg": 1
-            },
-            "neck": 52,
-            "shots_to_kill": 6,
-            "stomach": 52,
-            "time_between_shots": 359.2814371257485,
-            "ttk": 1796.4071856287424,
-            "upperarm": 52,
-            "upperleg": 52
+              "lowerarm": 1.0556,
+              "upperleg": 1,
+              "lowerleg": 1
+            }
           }
         ],
-        "mag": 7
+        "mag": 40
       },
       "loadouts": {
         "aggressive": {
           "attachments": [
             {
               "slot": "Muzzle",
-              "name": "Bruen Retort .50"
+              "name": "TA TacPro-56"
             },
             {
-              "slot": "Optic",
-              "name": "KV Corsac Holo"
+              "slot": "Barrel",
+              "name": "RV-B v2 Barrel"
             },
             {
-              "slot": "Magazine",
-              "name": "25 Round Drum Mag"
+              "slot": "Underbarrel",
+              "name": "FSS Fireline Grip"
             },
             {
-              "slot": "Rear Grip",
-              "name": "TT Iron Guard Kit"
+              "slot": "Stock",
+              "name": "EXP U-Turn Stock"
             },
             {
-              "slot": "Laser",
-              "name": "Corvus Aves-3"
+              "slot": "Ammunition",
+              "name": "4.6x30mm High Velocity"
             }
           ],
-          "rating": 4.25,
+          "rating": 4.75,
           "description": "Close Range meta build",
-          "loadout_code": "P02-VMGBY-353W1-1",
+          "loadout_code": "S03-3K9Y5-L7T46-8711",
           "image": null
         },
         "long_range": null,
         "balanced": null,
-        "sniper_support": null
+        "sniper_support": {
+          "attachments": [
+            {
+              "slot": "Muzzle",
+              "name": "XRK Herder 40"
+            },
+            {
+              "slot": "Barrel",
+              "name": "VB-46 Series 11"
+            },
+            {
+              "slot": "Magazine",
+              "name": "60 Round Drum"
+            },
+            {
+              "slot": "Rear Grip",
+              "name": "V46 R-Skel Grip"
+            },
+            {
+              "slot": "Ammunition",
+              "name": "4.6x30mm High Velocity"
+            }
+          ],
+          "rating": 4.99,
+          "description": "Sniper Support meta build",
+          "loadout_code": "S03-3K9Y5-K3HJT-KW11",
+          "image": null
+        }
       }
     }
   ]

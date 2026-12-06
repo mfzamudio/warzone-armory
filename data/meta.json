@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T13:08:40.239457+00:00",
+  "last_updated": "2026-12-06T13:07:09.095864+00:00",
   "top_weapons": [
     {
       "name": "Axion",
@@ -104,12 +104,8 @@
   ],
   "top_meta_scores": [
     {
-      "name": "Kastov 762",
-      "score": 4.57
-    },
-    {
-      "name": ".50 GS",
-      "score": 4.25
+      "name": "VEL 46",
+      "score": 4.99
     },
     {
       "name": "Cronen Squall",
@@ -118,44 +114,8 @@
   ],
   "top_attachments": [
     {
-      "name": "Cronen R808",
+      "name": "4.6x30mm High Velocity",
       "count": 2
-    },
-    {
-      "name": "Gauge-12 Mono",
-      "count": 1
-    },
-    {
-      "name": "BCS-K 589mm Barrel",
-      "count": 1
-    },
-    {
-      "name": "45 Round Mag 7.62",
-      "count": 1
-    },
-    {
-      "name": "Hanbit Blitz v.9",
-      "count": 1
-    },
-    {
-      "name": "FJX Ghostfire 16.3\"",
-      "count": 1
-    },
-    {
-      "name": "SZ Helios Holo",
-      "count": 1
-    },
-    {
-      "name": "45 Round Mag",
-      "count": 1
-    },
-    {
-      "name": "FJX Kastov Grip",
-      "count": 1
-    },
-    {
-      "name": "Kastov Dogfighter 27",
-      "count": 1
     },
     {
       "name": "EXP Undertow Gen. 2",
@@ -163,6 +123,10 @@
     },
     {
       "name": "FJX Sypher 27\"",
+      "count": 1
+    },
+    {
+      "name": "Cronen R808",
       "count": 1
     },
     {
@@ -174,35 +138,39 @@
       "count": 1
     },
     {
-      "name": "Bruen Retort .50",
+      "name": "TA TacPro-56",
       "count": 1
     },
     {
-      "name": "KV Corsac Holo",
+      "name": "RV-B v2 Barrel",
       "count": 1
     },
     {
-      "name": "25 Round Drum Mag",
+      "name": "FSS Fireline Grip",
       "count": 1
     },
     {
-      "name": "TT Iron Guard Kit",
+      "name": "EXP U-Turn Stock",
       "count": 1
     },
     {
-      "name": "Corvus Aves-3",
+      "name": "XRK Herder 40",
+      "count": 1
+    },
+    {
+      "name": "VB-46 Series 11",
+      "count": 1
+    },
+    {
+      "name": "60 Round Drum",
+      "count": 1
+    },
+    {
+      "name": "V46 R-Skel Grip",
       "count": 1
     }
   ],
   "top_slots": [
-    {
-      "slot": "Optic",
-      "count": 4
-    },
-    {
-      "slot": "Magazine",
-      "count": 4
-    },
     {
       "slot": "Muzzle",
       "count": 3
@@ -212,28 +180,36 @@
       "count": 3
     },
     {
-      "slot": "Stock",
-      "count": 2
-    },
-    {
-      "slot": "Rear Grip",
-      "count": 2
-    },
-    {
       "slot": "Ammunition",
+      "count": 3
+    },
+    {
+      "slot": "Magazine",
+      "count": 2
+    },
+    {
+      "slot": "Optic",
       "count": 1
     },
     {
-      "slot": "Laser",
+      "slot": "Underbarrel",
+      "count": 1
+    },
+    {
+      "slot": "Stock",
+      "count": 1
+    },
+    {
+      "slot": "Rear Grip",
       "count": 1
     }
   ],
   "playstyle_coverage": {
     "aggressive": 1,
-    "long_range": 2,
+    "long_range": 1,
     "balanced": 0,
     "sniper_support": 1
   },
   "popularity": [],
-  "total_weapons": 3
+  "total_weapons": 2
 }
