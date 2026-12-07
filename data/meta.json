@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T13:07:09.095864+00:00",
+  "last_updated": "2026-12-07T14:57:11.892859+00:00",
   "top_weapons": [
     {
       "name": "Axion",
@@ -104,19 +104,11 @@
   ],
   "top_meta_scores": [
     {
-      "name": "VEL 46",
-      "score": 4.99
-    },
-    {
       "name": "Cronen Squall",
       "score": 3.85
     }
   ],
   "top_attachments": [
-    {
-      "name": "4.6x30mm High Velocity",
-      "count": 2
-    },
     {
       "name": "EXP Undertow Gen. 2",
       "count": 1
@@ -136,80 +128,36 @@
     {
       "name": "6.8 Wrath High Velocity",
       "count": 1
-    },
-    {
-      "name": "TA TacPro-56",
-      "count": 1
-    },
-    {
-      "name": "RV-B v2 Barrel",
-      "count": 1
-    },
-    {
-      "name": "FSS Fireline Grip",
-      "count": 1
-    },
-    {
-      "name": "EXP U-Turn Stock",
-      "count": 1
-    },
-    {
-      "name": "XRK Herder 40",
-      "count": 1
-    },
-    {
-      "name": "VB-46 Series 11",
-      "count": 1
-    },
-    {
-      "name": "60 Round Drum",
-      "count": 1
-    },
-    {
-      "name": "V46 R-Skel Grip",
-      "count": 1
     }
   ],
   "top_slots": [
     {
       "slot": "Muzzle",
-      "count": 3
+      "count": 1
     },
     {
       "slot": "Barrel",
-      "count": 3
-    },
-    {
-      "slot": "Ammunition",
-      "count": 3
-    },
-    {
-      "slot": "Magazine",
-      "count": 2
+      "count": 1
     },
     {
       "slot": "Optic",
       "count": 1
     },
     {
-      "slot": "Underbarrel",
+      "slot": "Magazine",
       "count": 1
     },
     {
-      "slot": "Stock",
-      "count": 1
-    },
-    {
-      "slot": "Rear Grip",
+      "slot": "Ammunition",
       "count": 1
     }
   ],
   "playstyle_coverage": {
-    "aggressive": 1,
+    "aggressive": 0,
     "long_range": 1,
     "balanced": 0,
-    "sniper_support": 1
+    "sniper_support": 0
   },
   "popularity": [],
-  "total_weapons": 2
+  "total_weapons": 1
 }
