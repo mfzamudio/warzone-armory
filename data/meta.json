@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T17:45:37.242598+00:00",
+  "last_updated": "2026-12-10T19:25:30.029982+00:00",
   "top_weapons": [
     {
       "name": "Axion",
@@ -102,62 +102,15 @@
       "rank": 20
     }
   ],
-  "top_meta_scores": [
-    {
-      "name": "Cronen Squall",
-      "score": 3.85
-    }
-  ],
-  "top_attachments": [
-    {
-      "name": "EXP Undertow Gen. 2",
-      "count": 1
-    },
-    {
-      "name": "FJX Sypher 27\"",
-      "count": 1
-    },
-    {
-      "name": "Cronen R808",
-      "count": 1
-    },
-    {
-      "name": "30 Round Mag",
-      "count": 1
-    },
-    {
-      "name": "6.8 Wrath High Velocity",
-      "count": 1
-    }
-  ],
-  "top_slots": [
-    {
-      "slot": "Muzzle",
-      "count": 1
-    },
-    {
-      "slot": "Barrel",
-      "count": 1
-    },
-    {
-      "slot": "Optic",
-      "count": 1
-    },
-    {
-      "slot": "Magazine",
-      "count": 1
-    },
-    {
-      "slot": "Ammunition",
-      "count": 1
-    }
-  ],
+  "top_meta_scores": [],
+  "top_attachments": [],
+  "top_slots": [],
   "playstyle_coverage": {
     "aggressive": 0,
-    "long_range": 1,
+    "long_range": 0,
     "balanced": 0,
     "sniper_support": 0
   },
   "popularity": [],
-  "total_weapons": 1
+  "total_weapons": 0
 }
